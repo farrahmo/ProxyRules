@@ -1,0 +1,107 @@
+# NAME: Hyperliquid
+# DESCRIPTION: Hyperliquid 分流规则（官方服务、交易应用、HyperEVM、DeFi、跨链桥、钱包及生态工具）
+# UPDATED: 2026-12-14
+# DOMAIN-SUFFIX: 85
+# TOTAL: 85
+
+# Official Hyperliquid
+DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,hyperliquid-testnet.xyz
+DOMAIN-SUFFIX,hyperliquid.gitbook.io
+DOMAIN-SUFFIX,hyperfoundation.org
+DOMAIN-SUFFIX,hyperliquid.statuspage.io
+DOMAIN-SUFFIX,hyperliquid.medium.com
+
+# Trading Platforms
+DOMAIN-SUFFIX,perpex.co
+DOMAIN-SUFFIX,based.one
+DOMAIN-SUFFIX,chaotic.markets
+DOMAIN-SUFFIX,dreamcash.xyz
+DOMAIN-SUFFIX,hyperdash.com
+DOMAIN-SUFFIX,insilicoterminal.com
+DOMAIN-SUFFIX,kerfdesk.app
+DOMAIN-SUFFIX,lit.trade
+DOMAIN-SUFFIX,prowdex.com
+DOMAIN-SUFFIX,pvp.trade
+DOMAIN-SUFFIX,trade.xyz
+DOMAIN-SUFFIX,dexari.com
+DOMAIN-SUFFIX,fomo.family
+DOMAIN-SUFFIX,liquid.trade
+DOMAIN-SUFFIX,bullpen.fi
+DOMAIN-SUFFIX,tread.fi
+DOMAIN-SUFFIX,axiom.trade
+DOMAIN-SUFFIX,hypurr.fun
+
+# Wallets and Copy Trading
+DOMAIN-SUFFIX,ownbit.io
+DOMAIN-SUFFIX,alphayou.net
+DOMAIN-SUFFIX,arco.so
+DOMAIN-SUFFIX,coinpilot.com
+DOMAIN-SUFFIX,darktrade.ai
+DOMAIN-SUFFIX,dexly.trade
+DOMAIN-SUFFIX,getfarao.com
+DOMAIN-SUFFIX,hypercopy.co
+DOMAIN-SUFFIX,kopi.cat
+DOMAIN-SUFFIX,mirrorly.xyz
+DOMAIN-SUFFIX,hyperx.trade
+
+# Trading Bots and Automation
+DOMAIN-SUFFIX,bitsgap.com
+DOMAIN-SUFFIX,goodcrypto.app
+DOMAIN-SUFFIX,katoshi.ai
+DOMAIN-SUFFIX,nyria.io
+DOMAIN-SUFFIX,perpguard.com
+DOMAIN-SUFFIX,senpi.ai
+DOMAIN-SUFFIX,signalview.xyz
+DOMAIN-SUFFIX,sypherscore.com
+DOMAIN-SUFFIX,wundertrading.com
+
+# Analytics and Explorers
+DOMAIN-SUFFIX,hyperscreener.asxn.xyz
+DOMAIN-SUFFIX,chainalmanac.com
+DOMAIN-SUFFIX,coinglass.com
+DOMAIN-SUFFIX,corvan.trade
+DOMAIN-SUFFIX,defillama.com
+DOMAIN-SUFFIX,hyperevmscan.io
+DOMAIN-SUFFIX,hypurrscan.io
+DOMAIN-SUFFIX,zmarketlab.com
+DOMAIN-SUFFIX,hypertracker.io
+DOMAIN-SUFFIX,labelyx.xyz
+DOMAIN-SUFFIX,nansen.ai
+DOMAIN-SUFFIX,roastmytrade.com
+DOMAIN-SUFFIX,tradecopilot.app
+
+# HIP-3 and HIP-4 Markets
+DOMAIN-SUFFIX,entropy.io
+DOMAIN-SUFFIX,markets.xyz
+DOMAIN-SUFFIX,paragon.trade
+DOMAIN-SUFFIX,usehyperodds.com
+DOMAIN-SUFFIX,outcome.xyz
+DOMAIN-SUFFIX,hip4.ag
+DOMAIN-SUFFIX,slay.money
+DOMAIN-SUFFIX,markets.stratium.xyz
+
+# HyperEVM and DeFi
+DOMAIN-SUFFIX,usefelix.xyz
+DOMAIN-SUFFIX,hyperlend.finance
+DOMAIN-SUFFIX,hyperswap.exchange
+DOMAIN-SUFFIX,kinetiq.xyz
+DOMAIN-SUFFIX,liminal.money
+DOMAIN-SUFFIX,prjx.com
+DOMAIN-SUFFIX,hyperunit.xyz
+DOMAIN-SUFFIX,valantis.xyz
+DOMAIN-SUFFIX,hypurrfi.com
+DOMAIN-SUFFIX,hyperdrive.fi
+DOMAIN-SUFFIX,growi.fi
+DOMAIN-SUFFIX,valantis.xyz
+
+# Developer Tools and Data Infrastructure
+DOMAIN-SUFFIX,app.hypr.markets
+DOMAIN-SUFFIX,cryptofeed402.site
+DOMAIN-SUFFIX,dexpaprika.com
+DOMAIN-SUFFIX,feraterra.app
+DOMAIN-SUFFIX,hydromancer.xyz
+DOMAIN-SUFFIX,ironflow.sh
+DOMAIN-SUFFIX,sqd.dev
+DOMAIN-SUFFIX,tiktape.xyz
+DOMAIN-SUFFIX,vike.io
