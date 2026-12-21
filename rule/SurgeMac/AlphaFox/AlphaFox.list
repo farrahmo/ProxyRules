@@ -1,0 +1,7 @@
+# NAME: AlphaFox
+# DESCRIPTION: AlphaFox 分流规则
+# UPDATED: 2026-12-22
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+DOMAIN-SUFFIX,alphafox.app
+DOMAIN-SUFFIX,alphafoxai.github.io
